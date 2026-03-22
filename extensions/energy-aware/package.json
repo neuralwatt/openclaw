@@ -1,0 +1,11 @@
+{
+  "name": "@openclaw/energy-aware",
+  "version": "2026.3.14",
+  "private": true,
+  "type": "module",
+  "openclaw": {
+    "extensions": [
+      "./index.ts"
+    ]
+  }
+}

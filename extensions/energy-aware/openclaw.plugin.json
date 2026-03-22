@@ -1,0 +1,8 @@
+{
+  "id": "energy-aware",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {}
+  }
+}

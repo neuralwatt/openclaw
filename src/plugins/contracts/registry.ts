@@ -5,6 +5,7 @@ import chutesPlugin from "../../../extensions/chutes/index.js";
 import cloudflareAiGatewayPlugin from "../../../extensions/cloudflare-ai-gateway/index.js";
 import copilotProxyPlugin from "../../../extensions/copilot-proxy/index.js";
 import elevenLabsPlugin from "../../../extensions/elevenlabs/index.js";
+import energyAwarePlugin from "../../../extensions/energy-aware/index.js";
 import falPlugin from "../../../extensions/fal/index.js";
 import githubCopilotPlugin from "../../../extensions/github-copilot/index.js";
 import googlePlugin from "../../../extensions/google/index.js";
@@ -388,6 +389,7 @@ const bundledPluginRegistrationList = dedupePlugins([
   ...bundledMediaUnderstandingPlugins,
   ...bundledImageGenerationPlugins,
   ...bundledWebSearchPlugins,
+  energyAwarePlugin,
 ]);
 
 function mergeIds(existing: string[], next: string[]): string[] {
